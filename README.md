@@ -90,6 +90,7 @@ The role of Marketing has dramatically evolved over the last decade. Historicall
 - [The Four Obsessions of an Extraordinary Executive: The Four Disciplines at the Heart of Making Any Organization World Class by Patrick Lencioni](https://www.goodreads.com/book/show/49172.The_Four_Obsessions_of_an_Extraordinary_Executive)  - In this follow-up to his best-selling book, The Five Temptations of a CEO, Patrick Lencioni's focus is on a leader's crucial role in building a healthy organization--an often overlooked but essential element of business life that is the linchpin of sustained success. 
 
 # Resources
+- [Unicorn Embassy](https://unicornembassy.com) – International community for emigrant tech founders, with active chapters in 8 cities (Yerevan, Tbilisi, Belgrade, Dubai, Istanbul, Barcelona, Valencia, Bali). 150+ events. Bilingual EN/RU. Free.
 - [Product Hunt](http://www.producthunt.com/)
 - [Hacker News](https://news.ycombinator.com/)
 - [Crunchbase](http://www.crunchbase.com/)
